@@ -165,7 +165,7 @@ Resume screening system prototype
 
 👨‍💻 Author
 
-Yedu Krishnan
+Vaishnav R Nair
 BTech – Computer Science and Engineering
 
 📄 License
